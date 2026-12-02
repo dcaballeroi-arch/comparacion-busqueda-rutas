@@ -1,0 +1,113 @@
+{
+  "instances": 1600,
+  "rows": 6400,
+  "optimality": {
+    "Dijkstra": {
+      "max_rel_excess_vs_dijkstra": 0.0,
+      "min_rel_excess_vs_dijkstra": 0.0
+    },
+    "A*": {
+      "max_rel_excess_vs_dijkstra": 0.0,
+      "min_rel_excess_vs_dijkstra": 0.0
+    },
+    "Theta*": {
+      "max_rel_excess_vs_dijkstra": -0.007695482553371867,
+      "min_rel_excess_vs_dijkstra": -0.07474849173849613
+    },
+    "JPS": {
+      "max_rel_excess_vs_dijkstra": 0.0,
+      "min_rel_excess_vs_dijkstra": 0.0
+    }
+  },
+  "aggregate": {
+    "Dijkstra": {
+      "time_ms_median": 21.820245,
+      "expanded_median": 12831.5,
+      "generated_median": 13188.0,
+      "memory_kib_median": 2582.301,
+      "turns_median": 54.0,
+      "speedup_vs_dijkstra_median": 1.0
+    },
+    "A*": {
+      "time_ms_median": 5.35248,
+      "expanded_median": 2532.5,
+      "generated_median": 3692.5,
+      "memory_kib_median": 658.0465,
+      "turns_median": 54.0,
+      "speedup_vs_dijkstra_median": 4.486834506011933
+    },
+    "Theta*": {
+      "time_ms_median": 10.50995,
+      "expanded_median": 2498.0,
+      "generated_median": 3414.5,
+      "memory_kib_median": 650.566,
+      "turns_median": 30.0,
+      "speedup_vs_dijkstra_median": 2.296233006103607
+    },
+    "JPS": {
+      "time_ms_median": 7.520435,
+      "expanded_median": 1211.0,
+      "generated_median": 1602.0,
+      "memory_kib_median": 358.8165,
+      "turns_median": 55.0,
+      "speedup_vs_dijkstra_median": 3.0434767882659663
+    }
+  },
+  "h1_by_density": [
+    {
+      "density": 0.1,
+      "RT_median": 0.5396269925892698,
+      "ci": [
+        0.5260568808481619,
+        0.5528105223973199
+      ]
+    },
+    {
+      "density": 0.2,
+      "RT_median": 0.6485510840817026,
+      "ci": [
+        0.6414167017559725,
+        0.6547533611498657
+      ]
+    },
+    {
+      "density": 0.3,
+      "RT_median": 0.765299695806744,
+      "ci": [
+        0.7612141998979174,
+        0.770466203607133
+      ]
+    },
+    {
+      "density": 0.4,
+      "RT_median": 0.9087558716687809,
+      "ci": [
+        0.9043373942827911,
+        0.9131770454361201
+      ]
+    }
+  ],
+  "expanded_ratio_astar_over_jps_median": 2.047131870055738,
+  "touched_ratio_jps_over_astar_median": 0.7886436054872921,
+  "h2_pooled": {
+    "rho_median": 0.9600043751279402,
+    "rho_ci": [
+      0.9592994260414132,
+      0.9609587585227173
+    ],
+    "rho_min": 0.9252515082615038,
+    "rho_max": 0.9923045174466282,
+    "time_ratio_median": 1.8595872624238021,
+    "time_ratio_ci": [
+      1.8387265239360575,
+      1.882518828296454
+    ]
+  },
+  "turns_median": {
+    "Dijkstra": 54.0,
+    "A*": 54.0,
+    "Theta*": 30.0,
+    "JPS": 55.0
+  },
+  "turns_theta_over_astar_median": 0.6
+}
