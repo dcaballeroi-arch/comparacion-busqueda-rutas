@@ -3,8 +3,8 @@
 **Dijkstra, A\*, Theta\* y Jump Point Search (JPS)** sobre cuadrículas de ocho
 direcciones con costo uniforme (1 ortogonal, √2 diagonal) y sin cortar esquinas.
 
-Proyecto del curso de Inteligencia Artificial — [Programa y universidad].
-Integrantes: [nombres].
+Proyecto del curso de Inteligencia Artificial — Ingeniería Mecatrónica, Universidad Nacional de Colombia - Sede La paz.
+Integrantes: Kevin Andres Trillos Rodriguez, Dainer Armando Caballero Iglesia.
 
 ## Resultados principales (1 600 instancias)
 
