@@ -13,11 +13,10 @@ contenido técnico.
 ## Uso en el trabajo
 
 1. Ayuda en implementación y corrección de errores en el codigo.
-2. Pruebas de correctitud (`tests/`): A* y JPS frente al costo óptimo de
-   Dijkstra y validez de todas las rutas.
-3. Ejecución del diseño experimental y del análisis estadístico
+2. Pruebas de validación y correctitud (`tests/`): A* y JPS frente al costo óptimo de
+   Dijkstra y de  las rutas.
+3. Guia de ejecución del diseño experimental y del análisis estadístico
    (`experiments/`); todos los números del documento salen de `results/`.
-4. Borradores del resumen, los resultados y las conclusiones, y ajuste de la
+4. Mejora de borradores del resumen, los resultados y las conclusiones, y ajuste de la
    metodología a lo implementado.
-5. Revisión del documento: tiempos verbales, definición del tiempo medido,
-   rango de tamaños de mapa y una cita de complejidad.
+5. Revisión del documento
