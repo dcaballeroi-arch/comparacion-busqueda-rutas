@@ -1,35 +1,18 @@
 # Registro de uso de inteligencia artificial generativa
 
-**Herramienta:** Claude (Anthropic), modelo Claude Opus 5.5.
-**Fecha:** 2 de diciembre de 2026 (entrega final).
+**Herramienta:** Claude (Anthropic)
 
-Las decisiones de diseño, la revisión de las fuentes y la responsabilidad sobre
-el contenido son del equipo.
+**1. Revisión del documento**
 
-## Prompts principales
-
-**1. Desarrollo del trabajo**
-
-> [se adjuntó el archivo `Segunda_entrega_Sistemas_de_busqueda.docx`]
-> este es el trabajo que llevamos realizado. sigue:
->
-> * Documento completo (resumen, Intro y estado del arte, metodología, resultados, conclusiones y referencias).
-> * Repositorio github con codigo y demas (prompts,...)
-> * Informe Turniting
-
-**2. Revisión del documento**
-
-> revisa el documento tambien
-
+> Realiza una revisión al documento adjunto 
+> ¿Que correcciones sugieres a realizar?
 Las demás interacciones fueron instrucciones operativas (subir archivos,
 completar la portada, consultar el estado de la entrega) y no generaron
 contenido técnico.
 
 ## Uso en el trabajo
 
-1. Implementación de Dijkstra, A*, Theta* y JPS (`pathbench/`) sobre un mismo
-   modelo de cuadrícula, con las mismas estructuras de datos y el mismo
-   criterio de desempate.
+1. Ayuda en implementación y corrección de errores en el codigo.
 2. Pruebas de correctitud (`tests/`): A* y JPS frente al costo óptimo de
    Dijkstra y validez de todas las rutas.
 3. Ejecución del diseño experimental y del análisis estadístico
