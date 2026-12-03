@@ -7,7 +7,7 @@
 > Realiza una revisión al documento adjunto 
 > ¿Que correcciones sugieres a realizar?
 Las demás interacciones fueron instrucciones operativas (subir archivos,
-completar la portada, consultar el estado de la entrega) y no generaron
+completar la portada, consultas) y no generaron
 contenido técnico.
 
 ## Uso en el trabajo
