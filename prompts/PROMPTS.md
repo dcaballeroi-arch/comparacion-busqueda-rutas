@@ -1,14 +1,12 @@
 # Registro de uso de inteligencia artificial generativa
 
 **Herramienta:** Claude (Anthropic)
-
+**Roles:** Tutor, Revisor
 **1. Revisión del documento**
 
-> Realiza una revisión al documento adjunto 
+> Realiza una revisión al documento
 > ¿Que correcciones sugieres a realizar?
-Las demás interacciones fueron instrucciones operativas (subir archivos,
-completar la portada, consultas) y no generaron
-contenido técnico.
+
 
 ## Uso en el trabajo
 
