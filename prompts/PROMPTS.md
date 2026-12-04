@@ -7,6 +7,9 @@
 **1. Revisión del documento**
 
 > Realiza una revisión al documento
+
+**2. Tutorías del trabajo**
+
 > ¿Que correcciones sugieres a realizar?
 
 
